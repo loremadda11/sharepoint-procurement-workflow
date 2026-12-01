@@ -1,0 +1,12 @@
+{
+  "description": "Synthetic documentation example only. Not a SharePoint import schema.",
+  "project": "PROJECT-DEMO",
+  "active": true,
+  "roles": {
+    "buyers": ["buyer-demo"],
+    "projectManager": "pm-demo",
+    "contractsTeam": ["contracts-demo"],
+    "technicalContributors": ["technical-demo"]
+  },
+  "folderTemplate": ["Tender materials", "Contract attachments", "Contract"]
+}
