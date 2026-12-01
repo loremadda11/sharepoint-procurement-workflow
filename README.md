@@ -49,7 +49,7 @@ flowchart TD
 
 I designed and built this solution end to end as the organization's IT/CDE Manager:
 
-- defined the role-based access model and folder hierarchy with the business stakeholders;
+- translated the manual procurement process into a role-based access model and folder hierarchy;
 - built the four Power Automate flows (project/group sync, request provisioning, buyer notification, approval);
 - configured and troubleshot the workspace with PnP PowerShell, SharePoint REST/CSOM and JSON column formatting;
 - redesigned the approval mechanism after the first version proved unreliable, and ran the pilot validation.
